@@ -1,0 +1,14 @@
+{
+  "name": "deepfake_audio_features",
+  "description": "Extracts compact spectral features (log-mel energies + spectral stats) optimized for embedded inference on nRF5340.",
+  "type": "dsp",
+  "version": 1,
+  "inputDimensions": ["time"],
+  "outputDimensions": ["features"],
+  "parameters": {
+    "sample_rate": 16000,
+    "n_mels": 13,
+    "fft_size": 1024,
+    "hop_size": 512
+  }
+}

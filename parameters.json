@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "type": "machine-learning",
+    "info": {
+        "name": "DSP",
+        "description": "test",
+        "operatesOn": "audio",
+        "indRequiresGpu": false
+    },
+    "parameters": []
+}
